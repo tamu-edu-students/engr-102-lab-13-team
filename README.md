@@ -65,7 +65,7 @@ Create a document named `reflection_yourname.pdf` and answer the following quest
 
 6. **Wait, we get to use AI tools?!** Yes... but only for the coding portion of the assignment. Your design plan and reflection must be written by you, in your own words, WITHOUT AI tools.
 
-7. **Can I program a different game or do I have to choose one of those listed in the pdf?** If you want to program a different game, talk to your instructor during class.
+7. **Can I program a different game or do I have to choose one of those listed above?** If you want to program a different game, talk to your instructor during class.
 
 8. **Do I have to use the bottom-up design method?** Yes, but just to start. It's okay to get halfway through then switch to the top-down approach (or something else entirely).
 
